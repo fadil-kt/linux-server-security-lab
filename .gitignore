@@ -1,0 +1,5 @@
+*.iso
+*.vmdk
+*.vmx*
+Thumbs.db
+.DS_Store
